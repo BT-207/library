@@ -1,0 +1,14 @@
+# Smart Library – Python Dependencies
+# Install with:  pip install -r requirements.txt
+#
+# Versions pinned to what was used during development and testing.
+# If you upgrade Python or any package, re-run the full pipeline
+# (generate_data.py → features.py → train_model.py) to ensure compatibility.
+
+pandas==3.1.2
+numpy==2.5.5
+scikit-learn==1.9.1
+matplotlib==3.11.2
+seaborn==0.13.2
+streamlit==1.68.0
+joblib==1.6.0
